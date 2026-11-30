@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#4f46e5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FED Prep">
+  <title>FED Prep</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="backBtn" aria-label="Назад" hidden>←</button>
+    <h1 id="pageTitle">FED Prep</h1>
+    <button class="icon-btn" id="themeBtn" aria-label="Сменить тему">◐</button>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Разделы">
+    <a href="#/learn" data-tab="learn"><span class="ti">📚</span><span>Учить</span></a>
+    <a href="#/tests" data-tab="tests"><span class="ti">✅</span><span>Тесты</span></a>
+    <a href="#/mock" data-tab="mock"><span class="ti">🎤</span><span>Собес</span></a>
+    <a href="#/progress" data-tab="progress"><span class="ti">📈</span><span>Прогресс</span></a>
+  </nav>
+
+  <script src="js/store.js"></script>
+  <script src="js/viz.js"></script>
+  <script src="data/matrix.js"></script>
+  <script src="data/js.js"></script>
+  <script src="data/ts.js"></script>
+  <script src="data/vue.js"></script>
+  <script src="data/web.js"></script>
+  <script src="data/tools.js"></script>
+  <script src="data/backend.js"></script>
+  <script src="data/arch.js"></script>
+  <script src="data/ai.js"></script>
+  <script src="data/mono.js"></script>
+  <script src="data/testing.js"></script>
+  <script src="data/extra.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
